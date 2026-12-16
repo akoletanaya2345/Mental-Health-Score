@@ -1,6 +1,6 @@
 "use strict";
 
-const API_BASE = "http://127.0.0.1:8001";
+const API_BASE = "https://mental-health-score-1-ok68.onrender.com";
 const MAX_SCORE = 10; // gauge scale (adjust if your model uses a different range)
 
 /* ---------- DOM ---------- */
